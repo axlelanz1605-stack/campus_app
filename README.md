@@ -1,6 +1,6 @@
 # campus_app
-
-A new Flutter project.
+Interim - Lab 03 Exercise
+Passed by: Axle Lanz Fernandez
 
 ## Getting Started
 
